@@ -69,6 +69,7 @@ def check_md(f):
 
 def check_timeline():
     seen = set()
+    conflict_slugs = {p.stem for p in (C / "conflicts").glob("*.json")} if (C / "conflicts").is_dir() else set()
     for f in sorted((C / "timeline").glob("*.json")):
         w = f"content/timeline/{f.name}"
         try:
@@ -86,6 +87,9 @@ def check_timeline():
                 err(w, f"{t}: unknown category {e.get('category')}")
             if not e.get("summary") or not e.get("sources") or not all(s.get("publisher") and str(s.get("url", "")).startswith("http") for s in e["sources"]):
                 err(w, f"{t}: missing summary or source")
+            if "conflicts" in e:
+                if not isinstance(e["conflicts"], list) or any(s not in conflict_slugs for s in e["conflicts"]):
+                    err(w, f"{t}: invalid conflicts tags {e.get('conflicts')!r}")
             if (e.get("date"), t) in seen:
                 err(w, f"{t}: duplicate entry")
             seen.add((e.get("date"), t))
@@ -142,6 +146,14 @@ def check_site():
     for x in ("feed.xml", "sitemap.xml"):
         try: xml.dom.minidom.parse(str(ROOT / x))
         except Exception as e: err(x, str(e))
+    smap = (ROOT / "sitemap.xml").read_text() if (ROOT / "sitemap.xml").exists() else ""
+    req_smap = ["https://thewartimereport.com/", "https://thewartimereport.com/reports/", "https://thewartimereport.com/pages/timeline.html"]
+    if (C / "conflicts").is_dir():
+        req_smap += ["https://thewartimereport.com/conflicts/", "https://thewartimereport.com/conflicts/archive.html"]
+        req_smap += [f"https://thewartimereport.com/conflicts/{p.stem}.html" for p in sorted((C / "conflicts").glob("*.json"))]
+    for u in req_smap:
+        if f"<loc>{u}</loc>" not in smap:
+            err("sitemap.xml", f"missing {u}")
     return len(files)
 
 

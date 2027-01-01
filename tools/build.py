@@ -148,7 +148,7 @@ def page(url, title, body, desc, *, kind="page", date=None, updated=None, index=
 </main>
 <footer class="foot"><div class="wrap">
 <div><a class="brand" href="/">The Wartime Report</a><p>An independent, open-source record of the 2026 Iran war and major global conflicts. Every report links to its sources.</p></div>
-<ul><li><a href="/pages/about.html">About and contact</a></li><li><a href="/pages/corrections.html">Corrections</a></li><li><a href="/reports/">All daily reports</a></li><li><a href="/feed.xml">RSS feed</a></li></ul>
+<ul><li><a href="/conflicts/">Active conflicts</a></li><li><a href="/pages/about.html">About and contact</a></li><li><a href="/pages/corrections.html">Corrections</a></li><li><a href="/reports/">All daily reports</a></li><li><a href="/feed.xml">RSS feed</a></li></ul>
 <ul><li><a href="https://github.com/thewartimereportorg/thewartimereport" rel="noopener">GitHub</a></li><li><a href="https://bsky.app/profile/wartimereport.bsky.social" rel="noopener">Bluesky</a></li><li><a href="https://x.com/wartimereport" rel="noopener">X</a></li></ul>
 </div></footer>
 <dialog id="search" aria-label="Search the site"><form method="dialog"><label for="q">Search reports, analysis and the timeline</label><div><input id="q" type="search" autocomplete="off"><button>Close</button></div></form><div id="hits" aria-live="polite"></div></dialog>
@@ -484,7 +484,7 @@ def home():
     lead = next(a for a in analysis if a["slug"] == cfg["lead"])
     r = reports[LATEST]
     picks = [a for k in cfg["home"] for a in analysis if a["slug"] == k]
-    body = f'''<h1 class="sr">The Wartime Report: the 2026 Iran war, day {NOW}</h1>
+    body = f'''<h1 class="sr">The Wartime Report: global conflicts and the 2026 Iran war, day {NOW}</h1>
 <section class="hero"><div class="hero-t"><h2><a href="{url_of(lead)}">{E(lead["title"])}</a></h2><p class="stand">{E(lead["description"])}</p><p class="acts"><a class="btn" href="{url_of(lead)}">Read where things stand</a><a href="/pages/start-here.html">New here? Start with the basics</a></p></div>
 <figure class="hero-m">{(ROOT / "assets/map/gulf.svg").read_text()}</figure></section>
 <div class="cols"><section><h2>Latest report</h2>{card(f"/reports/day-{LATEST}.html", f"Day {LATEST}, {tm(day_date(LATEST))}", r["title"], r["description"], "", "lead")}<p class="more"><a href="/reports/">All daily reports</a></p></section>
@@ -496,7 +496,7 @@ def home():
 
 
 def extras():
-    page("/404.html", "Page not found", '<article class="story"><header><h1>Page not found</h1><p class="stand">The address may be old or mistyped.</p></header><div class="prose"><p>Try the <a href="/pages/timeline.html">timeline</a>, the <a href="/reports/">daily reports</a> or the <a href="/">home page</a>.</p></div></article>', "Page not found.", index=False)
+    page("/404.html", "Page not found", '<article class="story"><header><h1>Page not found</h1><p class="stand">The address may be old or mistyped.</p></header><div class="prose"><p>Try the <a href="/conflicts/">active conflicts</a>, the <a href="/pages/timeline.html">timeline</a>, the <a href="/reports/">daily reports</a> or the <a href="/">home page</a>.</p></div></article>', "Page not found.", index=False)
     for old, new in cfg["redirects"].items():
         (ROOT / old).parent.mkdir(exist_ok=True)
         (ROOT / old).write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="{SITE}{new}"><meta http-equiv="refresh" content="0; url={new}"></head><body><p>This page has moved to <a href="{new}">{new}</a>.</p></body></html>\n')

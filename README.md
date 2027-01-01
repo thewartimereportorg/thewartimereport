@@ -1,6 +1,6 @@
 # The Wartime Report
 
-Source of [thewartimereport.com](https://thewartimereport.com), a sourced record of the 2026 Iran war.
+Source of [thewartimereport.com](https://thewartimereport.com), an independent sourced record of active global conflicts, the 2026 Iran war, and their political and economic connections.
 
 ## How it works
 
@@ -8,6 +8,7 @@ All text lives in `content/`. A small Python program with no dependencies turns 
 
 | Path | What it is |
 | --- | --- |
+| `content/conflicts/` | Active and archived conflict hubs (JSON), facts and documented cross-conflict connections |
 | `content/timeline/` | Events by month (JSON), each with a source |
 | `content/reports/` | Daily reports from Day 297 on (Markdown) |
 | `content/legacy/` | Reports for Days 1 to 36, as corrected in December 2026 |
