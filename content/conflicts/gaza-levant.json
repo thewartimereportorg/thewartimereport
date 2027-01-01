@@ -1,0 +1,68 @@
+{
+  "slug": "gaza-levant",
+  "name": "Gaza, Israel and Lebanon Conflict",
+  "short_name": "Gaza and Levant",
+  "region": "Eastern Mediterranean",
+  "status": "active",
+  "started": "2023-10-07",
+  "ended": null,
+  "updated": "2027-01-01",
+  "description": "Ongoing military strikes and casualties in Gaza despite the October 2025 ceasefire, West Bank violence, and Israeli-Hezbollah hostilities in Lebanon.",
+  "parties": [
+    "Israel",
+    "Hamas",
+    "Hezbollah",
+    "Palestinian armed groups"
+  ],
+  "keywords": [
+    "gaza",
+    "hamas",
+    "west bank",
+    "deir al-balah",
+    "beit lahiya",
+    "tripoli",
+    "unifil",
+    "lebanon"
+  ],
+  "where_it_stands": "Deadly clashes continue across Gaza despite the ceasefire in place since October 2025. Gaza's Health Ministry announced on December 28 that the war's Palestinian death toll had reached [75,000](https://www.ksat.com/news/world/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/), and New Year's Day strikes and gunfire killed 10 more Palestinians across Gaza City and Deir al-Balah, [Asharq Al-Awsat reported](https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-10-including-two-children). In Lebanon, Israel killed Hezbollah military chief Bilal Abu Issa near Beirut in late December as UNIFIL's mandate expired on December 31.",
+  "facts": [
+    {
+      "value": "75,000",
+      "label": "Gaza Palestinian death toll",
+      "detail": "Health Ministry cumulative count reported December 28, including 1,850 since the October 2025 ceasefire.",
+      "source": "KSAT / AP",
+      "url": "https://www.ksat.com/news/world/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/"
+    },
+    {
+      "value": "1,535",
+      "label": "Killed in 2026 (Gaza and West Bank)",
+      "detail": "Annual toll documented by Israeli rights group B'Tselem on December 29, including 259 children.",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261229-israel-killed-1535-palestinians-including-259-children-in-2026-rights-group/"
+    },
+    {
+      "value": "1,713",
+      "label": "West Bank structures demolished",
+      "detail": "Record 2026 total reported by B'Tselem on December 29.",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261229-israel-killed-1535-palestinians-including-259-children-in-2026-rights-group/"
+    }
+  ],
+  "connections": [
+    {
+      "target": "iran-war",
+      "kind": "military",
+      "summary": "Israel's operations against Hezbollah in Lebanon and Hamas in Gaza run alongside direct US-Israeli planning on renewed strikes against Iran.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    },
+    {
+      "target": "global-politics",
+      "kind": "politics",
+      "summary": "UNIFIL's mandate expiration on December 31 and Israeli settlement expansion plans in the West Bank are reshaping diplomatic debates at the UN and in Washington.",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/israel-to-consider-plans-for-427-new-settlement-units-in-occupied-west-bank/4174714"
+    }
+  ],
+  "archive_note": null
+}

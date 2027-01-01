@@ -69,6 +69,7 @@ def check_md(f):
 
 def check_timeline():
     seen = set()
+    conflict_slugs = {p.stem for p in (C / "conflicts").glob("*.json")} if (C / "conflicts").is_dir() else set()
     for f in sorted((C / "timeline").glob("*.json")):
         w = f"content/timeline/{f.name}"
         try:
@@ -86,6 +87,9 @@ def check_timeline():
                 err(w, f"{t}: unknown category {e.get('category')}")
             if not e.get("summary") or not e.get("sources") or not all(s.get("publisher") and str(s.get("url", "")).startswith("http") for s in e["sources"]):
                 err(w, f"{t}: missing summary or source")
+            if "conflicts" in e:
+                if not isinstance(e["conflicts"], list) or any(s not in conflict_slugs for s in e["conflicts"]):
+                    err(w, f"{t}: invalid conflicts tags {e.get('conflicts')!r}")
             if (e.get("date"), t) in seen:
                 err(w, f"{t}: duplicate entry")
             seen.add((e.get("date"), t))
@@ -142,6 +146,14 @@ def check_site():
     for x in ("feed.xml", "sitemap.xml"):
         try: xml.dom.minidom.parse(str(ROOT / x))
         except Exception as e: err(x, str(e))
+    smap = (ROOT / "sitemap.xml").read_text() if (ROOT / "sitemap.xml").exists() else ""
+    req_smap = ["https://thewartimereport.com/", "https://thewartimereport.com/reports/", "https://thewartimereport.com/pages/timeline.html"]
+    if (C / "conflicts").is_dir():
+        req_smap += ["https://thewartimereport.com/conflicts/", "https://thewartimereport.com/conflicts/archive.html"]
+        req_smap += [f"https://thewartimereport.com/conflicts/{p.stem}.html" for p in sorted((C / "conflicts").glob("*.json"))]
+    for u in req_smap:
+        if f"<loc>{u}</loc>" not in smap:
+            err("sitemap.xml", f"missing {u}")
     return len(files)
 
 
@@ -163,13 +175,69 @@ def check_links(files):
     if urls and len(unsure) > len(urls) / 2: err("link", "most links did not answer; is the network down?")
 
 
+def check_conflicts():
+    cdir = C / "conflicts"
+    if not cdir.is_dir():
+        return
+    files = sorted(cdir.glob("*.json"))
+    slugs = set()
+    loaded = []
+    for f in files:
+        w = f"content/conflicts/{f.name}"
+        try:
+            c = json.loads(f.read_text())
+        except Exception as e:
+            err(w, f"invalid JSON: {e}")
+            continue
+        slug = c.get("slug")
+        if slug != f.stem:
+            err(w, f"slug {slug!r} does not match filename {f.stem!r}")
+        slugs.add(slug)
+        loaded.append((w, c))
+    valid_targets = slugs | {"global-economy", "global-politics"}
+    for w, c in loaded:
+        for k in ("name", "short_name", "region", "status", "started", "updated", "description", "parties", "where_it_stands"):
+            if not c.get(k):
+                err(w, f"missing {k}")
+        if c.get("status") not in ("active", "archived"):
+            err(w, f"invalid status {c.get('status')!r}")
+        if len(c.get("description", "")) > 200:
+            err(w, "description over 200 characters")
+        for dk in ("started", "updated", "ended"):
+            if c.get(dk):
+                try:
+                    d = dt.date.fromisoformat(c[dk])
+                    if d > MAXDATE:
+                        err(w, f"{dk} is in the future: {d}")
+                except Exception as e:
+                    err(w, f"invalid {dk}: {e}")
+        if c.get("status") == "archived" and (not c.get("ended") or not c.get("archive_note")):
+            err(w, "archived conflict requires ended date and archive_note")
+        body = c.get("where_it_stands", "")
+        if m := FILLER.search(body):
+            err(w, f"filler text: {m.group()!r}")
+        if m := ADVICE.search(body):
+            err(w, f"investment advice: {m.group()!r}")
+        if not md.links(body):
+            err(w, "where_it_stands has no source link")
+        for x in c.get("facts", []):
+            if not x.get("value") or not x.get("label") or not x.get("source") or not str(x.get("url", "")).startswith("http"):
+                err(w, f"incomplete fact entry: {x.get('label', '?')}")
+        for cn in c.get("connections", []):
+            if cn.get("target") not in valid_targets:
+                err(w, f"connection target {cn.get('target')!r} does not exist")
+            if not cn.get("summary") or not cn.get("source") or not str(cn.get("url", "")).startswith("http"):
+                err(w, f"incomplete connection entry to {cn.get('target', '?')}")
+
+
 if __name__ == "__main__":
     mds = [f for d in ("articles", "reports", "markets") for f in sorted((C / d).glob("*.md"))]
     for f in mds: check_md(f)
     check_timeline()
+    check_conflicts()
     n = check_site() if "--content-only" not in sys.argv else 0
     if "--links" in sys.argv: check_links([pathlib.Path(sys.argv[sys.argv.index("--links") + 1])])
-    if "--links-all" in sys.argv: check_links(mds + sorted((C / "timeline").glob("*.json")) + [C / "facts.json"])
+    if "--links-all" in sys.argv: check_links(mds + sorted((C / "timeline").glob("*.json")) + sorted((C / "conflicts").glob("*.json")) + [C / "facts.json"])
     for b in bad[:80]: print("FAIL", b)
     print(f"{len(mds)} articles and reports, {n} pages: " + (f"{len(bad)} problems" if bad else "all checks passed"))
     sys.exit(1 if bad else 0)

@@ -1,0 +1,52 @@
+{
+  "slug": "eastern-drc",
+  "name": "Eastern DR Congo Conflict",
+  "short_name": "Eastern DR Congo",
+  "region": "Central Africa",
+  "status": "active",
+  "started": "2022-03-28",
+  "ended": null,
+  "updated": "2027-01-01",
+  "description": "Fighting between Kinshasa and the Rwanda-backed Front for the Refoundation of the Nation in eastern Congo, now under a one-month humanitarian pause.",
+  "parties": [
+    "Democratic Republic of the Congo",
+    "Front for the Refoundation of the Nation (FRN)",
+    "Rwanda",
+    "Burundi"
+  ],
+  "keywords": [
+    "congo",
+    "kinshasa",
+    "drc",
+    "uvira",
+    "burundi",
+    "rwanda"
+  ],
+  "where_it_stands": "Kinshasa and the Rwanda-backed Front for the Refoundation of the Nation announced a [one-month humanitarian pause](https://www.ksat.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/) on December 31 after US- and Qatari-backed talks, entering its first full day on [January 1](https://www.thekampalareport.com/latest/africa/2027010174022/drc-frn-agree-to-one-month-humanitarian-pause-in-eastern-congo.html). Burundian President Evariste Ndayishimiye said on December 28 that Burundian forces remain deployed in eastern Congo without a withdrawal timetable.",
+  "facts": [
+    {
+      "value": "30 days",
+      "label": "Humanitarian pause",
+      "detail": "Took effect night of December 31 across active fronts to allow aid delivery.",
+      "source": "KSAT / AP",
+      "url": "https://www.ksat.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/"
+    }
+  ],
+  "connections": [
+    {
+      "target": "iran-war",
+      "kind": "diplomacy",
+      "summary": "Qatar is simultaneously mediating the Doha peace track for eastern DR Congo and diplomatic channels around the US-Iran conflict.",
+      "source": "Daily News Egypt",
+      "url": "https://africa.dailynewsegypt.com/doha-peace-process-drc-mission/"
+    },
+    {
+      "target": "global-politics",
+      "kind": "politics",
+      "summary": "Burundi, whose president chairs the African Union, maintains troops in eastern Congo while regional states negotiate over rebel advances near Uvira.",
+      "source": "Daily News Egypt",
+      "url": "https://africa.dailynewsegypt.com/burundi-troops-dr-congo-civilians/"
+    }
+  ],
+  "archive_note": null
+}

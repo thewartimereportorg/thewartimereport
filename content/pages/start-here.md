@@ -35,4 +35,4 @@ The United States and Israel attacked Iran on February 28, 2026. Today, {{date}}
 
 ## Where to go next
 
-The [timeline](/pages/timeline.html) lists {{events}} events with sources. The [analysis section](/analysis/) has a chapter for every month. The [economy page](/economics/) charts oil, fuel and markets.
+The [conflicts tracker](/conflicts/) follows every major active war alongside its documented political and economic connections, and archives wars once fighting ends. The [timeline](/pages/timeline.html) lists {{events}} events with sources. The [analysis section](/analysis/) has a chapter for every month. The [economy page](/economics/) charts oil, fuel and markets.

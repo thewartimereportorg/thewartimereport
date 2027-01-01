@@ -1,0 +1,42 @@
+{
+  "slug": "myanmar",
+  "name": "Myanmar Civil War",
+  "short_name": "Myanmar",
+  "region": "Southeast Asia",
+  "status": "active",
+  "started": "2021-02-01",
+  "ended": null,
+  "updated": "2027-01-01",
+  "description": "Civil war between Myanmar's military junta and resistance coalitions, alongside Chinese-brokered diplomatic outreach ahead of February talks.",
+  "parties": [
+    "Myanmar military junta (SAC)",
+    "National Unity Government and People's Defense Forces",
+    "Ethnic armed organizations"
+  ],
+  "keywords": [
+    "myanmar",
+    "naypyidaw",
+    "min aung hlaing",
+    "junta"
+  ],
+  "where_it_stands": "Myanmar's military junta observed a brief 36-hour Christmas truce ending December 26 that carried [broad exceptions for military operations](https://myanmar-now.org/en/news/myanmar-junta-announces-christmas-truce-amid-escalating-attacks-on-civilians/). Junta leader Min Aung Hlaing traveled to [Guilin in southern China](https://www.thestandard.com.hk/china/article/352360/Myanmars-military-backed-leader-to-visit-China-ahead-of-peace-conference) on December 27 for talks with Chinese officials ahead of a planned February peace conference in Naypyidaw.",
+  "facts": [
+    {
+      "value": "Feb 2027",
+      "label": "Planned peace conference",
+      "detail": "Naypyidaw talks preceded by Min Aung Hlaing's December 27 visit to China.",
+      "source": "The Standard",
+      "url": "https://www.thestandard.com.hk/china/article/352360/Myanmars-military-backed-leader-to-visit-China-ahead-of-peace-conference"
+    }
+  ],
+  "connections": [
+    {
+      "target": "global-politics",
+      "kind": "diplomacy",
+      "summary": "Beijing's hosting of Min Aung Hlaing underscores China's expanding diplomatic role across Southeast Asian and Middle Eastern conflict tracks.",
+      "source": "The Standard",
+      "url": "https://www.thestandard.com.hk/china/article/352360/Myanmars-military-backed-leader-to-visit-China-ahead-of-peace-conference"
+    }
+  ],
+  "archive_note": null
+}

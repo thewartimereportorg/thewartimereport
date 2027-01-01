@@ -1,0 +1,85 @@
+{
+  "slug": "iran-war",
+  "name": "2026 Iran War and Gulf Maritime Conflict",
+  "short_name": "Iran War",
+  "region": "Middle East and Persian Gulf",
+  "status": "active",
+  "started": "2026-02-28",
+  "ended": null,
+  "updated": "2027-01-01",
+  "description": "US and Israeli operations against Iran, the US naval blockade of Iranian ports, tanker attacks in Hormuz, and regional fighting in Yemen, Lebanon, and Iraq.",
+  "parties": [
+    "United States",
+    "Israel",
+    "Iran",
+    "Ansar Allah (Houthis)",
+    "Hezbollah",
+    "Iraqi armed groups"
+  ],
+  "keywords": [
+    "iran",
+    "hormuz",
+    "irgc",
+    "houthi",
+    "hezbollah",
+    "basra",
+    "sohar",
+    "jazan",
+    "tehran",
+    "blockade",
+    "centcom",
+    "beirut",
+    "unifil",
+    "riyadh",
+    "yemen",
+    "oman"
+  ],
+  "where_it_stands": "Ten months after US and Israeli strikes began on February 28, 2026, large-scale bombing has paused while maritime warfare dominates the Persian Gulf, the Strait of Hormuz, and the Red Sea. President Donald Trump weighed renewed military options at Mar-a-Lago in late December while saying no strike was imminent as Tehran warned it remained locked and loaded. Tanker attacks off Oman, Saudi Arabia, and Iraq continued through December, leaving [43 million barrels of Iranian crude stranded at sea](https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa) as Brent crude closed 2026 at $90.33 a barrel.",
+  "facts": [
+    {
+      "value": "$90.33",
+      "label": "Brent crude year-end close",
+      "detail": "December 31, 2026 settlement, up 48.4 percent on the year.",
+      "source": "Clash Report",
+      "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
+    },
+    {
+      "value": "175 ships",
+      "label": "Turned back by US blockade",
+      "detail": "Since July, per CENTCOM count reported December 22.",
+      "source": "gCaptain",
+      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
+    },
+    {
+      "value": "25",
+      "label": "US service members dead",
+      "detail": "All causes, Pentagon count reported December 18.",
+      "source": "NewsNation",
+      "url": "https://www.yahoo.com/news/us/articles/data-shows-25-us-members-023852637.html"
+    }
+  ],
+  "connections": [
+    {
+      "target": "us-cuba",
+      "kind": "military",
+      "summary": "Israeli intelligence reportedly warned Washington that Iran had supplied attack drones to Cuba prior to the December 28 US airstrikes on Havana shipyard warehouses, and Tehran publicly backed Havana afterward.",
+      "source": "i24NEWS",
+      "url": "https://www.i24news.tv/en/news/international/artc-us-destroys-iranian-sea-drone-suspected-of-trying-to-lay-mines-in-the-strait-of-hormuz-live-blog"
+    },
+    {
+      "target": "gaza-levant",
+      "kind": "military",
+      "summary": "Fighting across Lebanon and Gaza interlocks directly with the Iran theater, including Israel's killing of Hezbollah military chief Bilal Abu Issa near Beirut and UNIFIL's mandate expiry on December 31.",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261227-iran-voices-solidarity-with-cuba-condemns-us-military-threats/"
+    },
+    {
+      "target": "global-economy",
+      "kind": "economy",
+      "summary": "Hormuz tanker strikes and the US naval blockade drove Brent crude up 48.4 percent across 2026 after a March peak of $118.35, raising global shipping insurance and energy costs.",
+      "source": "Clash Report",
+      "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
+    }
+  ],
+  "archive_note": null
+}

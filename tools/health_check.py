@@ -18,6 +18,7 @@ WWW = "https://www.thewartimereport.com/"
 WORKER = "https://wartime-subscribe.thewartimereport.workers.dev"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPORTS_DIR = ROOT / "content" / "reports"
+CONFLICTS_DIR = ROOT / "content" / "conflicts"
 UA = "TheWartimeReport-HealthCheck/1.0"
 
 
@@ -67,13 +68,22 @@ def latest_day_num() -> int | None:
     return max(nums) if nums else None
 
 
+def conflict_slugs() -> list[str]:
+    if not CONFLICTS_DIR.is_dir():
+        return []
+    return sorted(p.stem for p in CONFLICTS_DIR.glob("*.json"))
+
+
 def main() -> None:
     failures: list[str] = []
     checks: dict = {}
 
     latest = latest_day_num()
+    slugs = conflict_slugs()
     routes = [
         "/",
+        "/conflicts/",
+        "/conflicts/archive.html",
         "/reports/",
         "/pages/timeline.html",
         "/feed.xml",
@@ -84,19 +94,27 @@ def main() -> None:
         "/assets/js/search-index.json",
         "/images/og-image.png",
     ]
+    routes += [f"/conflicts/{slug}.html" for slug in slugs]
     if latest:
         routes.append(f"/reports/day-{latest}.html")
 
     for path in routes:
-        need_body = path in ("/", "/feed.xml", f"/reports/day-{latest}.html")
+        need_body = path in ("/", "/conflicts/", "/feed.xml", "/sitemap.xml", f"/reports/day-{latest}.html")
         code, _, text = http_req(SITE + path, method="GET" if need_body else "HEAD")
         checks[path] = code
         if code != 200:
             failures.append(f"{path} returned HTTP {code}")
         elif path == f"/reports/day-{latest}.html" and f"Day {latest}" not in text:
             failures.append(f"{path} missing 'Day {latest}' in HTML")
+        elif path == "/conflicts/" and "Active conflicts" not in text:
+            failures.append("/conflicts/ missing 'Active conflicts' heading")
         elif path == "/feed.xml" and "<rss" not in text:
             failures.append("/feed.xml missing <rss root element")
+        elif path == "/sitemap.xml":
+            if "/conflicts/" not in text:
+                failures.append("/sitemap.xml missing /conflicts/ URL")
+            if latest and f"/reports/day-{latest}.html" not in text:
+                failures.append(f"/sitemap.xml missing /reports/day-{latest}.html")
 
     www_code, www_hdrs, _ = http_req(WWW, method="HEAD", follow=False)
     loc = www_hdrs.get("Location") or www_hdrs.get("location") or ""

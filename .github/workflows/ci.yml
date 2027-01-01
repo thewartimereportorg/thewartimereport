@@ -22,7 +22,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -49,9 +49,9 @@ jobs:
       - name: Live link check on changed content files
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
-            CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD -- 'content/reports/*.md' 'content/articles/*.md' 'content/markets/*.md' || true)
+            CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD -- 'content/reports/*.md' 'content/articles/*.md' 'content/markets/*.md' 'content/conflicts/*.json' || true)
           else
-            CHANGED=$(git diff --name-only HEAD~1 HEAD -- 'content/reports/*.md' 'content/articles/*.md' 'content/markets/*.md' 2>/dev/null || true)
+            CHANGED=$(git diff --name-only HEAD~1 HEAD -- 'content/reports/*.md' 'content/articles/*.md' 'content/markets/*.md' 'content/conflicts/*.json' 2>/dev/null || true)
           fi
           for f in $CHANGED; do
             if [ -f "$f" ]; then

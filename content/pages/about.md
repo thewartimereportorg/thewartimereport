@@ -2,7 +2,9 @@
 title: About
 description: Who makes The Wartime Report, how it is written, and what its limits are.
 ---
-The Wartime Report is an independent record of the war that began when the United States and Israel attacked Iran on February 28, 2026, alongside sourced daily updates on other major global conflicts. It publishes a daily report, a sourced timeline, longer analysis and economic data. It has no ties to any government, military or political party.
+The Wartime Report is an independent record of the war that began when the United States and Israel attacked Iran on February 28, 2026, alongside dedicated hubs for [other active global conflicts](/conflicts/), a permanent [conflict archive](/conflicts/archive.html), a daily briefing, a sourced timeline, longer analysis and economic data. It has no ties to any government, military or political party.
+
+Active conflicts are added automatically when verified reporting confirms direct state-on-state military strikes or sustained multi-day clashes, and move to the [conflict archive](/conflicts/archive.html) once a ceasefire or settlement holds for 30 consecutive days with no renewed major fighting.
 
 The site is maintained by agrimshar.
 
