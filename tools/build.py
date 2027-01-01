@@ -14,7 +14,7 @@ DAY1 = dt.date(2026, 2, 28)
 E = html.escape
 Q = '"'
 cfg = json.loads((C / "site.json").read_text())
-NAV = [("/pages/start-here.html", "Start here"), ("/reports/", "Daily reports"), ("/pages/timeline.html", "Timeline"),
+NAV = [("/pages/start-here.html", "Start here"), ("/conflicts/", "Conflicts"), ("/reports/", "Daily reports"), ("/pages/timeline.html", "Timeline"),
        ("/analysis/", "Analysis"), ("/economics/", "Economy"), ("/investigations/", "Investigations"), ("/pages/about.html", "About")]
 KIND = {"chapter": "Month by month", "analysis": "Analysis", "explainer": "Explainer", "investigation": "Investigation"}
 cfg["facts"] = json.loads((C / "facts.json").read_text())
@@ -53,6 +53,13 @@ chapters = sorted((a for a in articles if a["kind"] == "chapter"), key=lambda a:
 invest = sorted((a for a in articles if a["kind"] == "investigation"), key=lambda a: a["d"], reverse=True)
 analysis = sorted((a for a in articles if a["kind"] in ("analysis", "explainer")), key=lambda a: (a["slug"] != cfg["lead"], -a["d"].toordinal(), a["title"]))
 corrections = json.loads((C / "corrections.json").read_text()) if (C / "corrections.json").exists() else []
+conflicts_list = sorted(
+    (json.loads(f.read_text()) for f in sorted((C / "conflicts").glob("*.json"))),
+    key=lambda c: (0 if c.get("status") == "active" else 1, 0 if c.get("slug") == "iran-war" else 1, -D(c["updated"]).toordinal(), c["name"]),
+) if (C / "conflicts").is_dir() else []
+conflicts_by_slug = {c["slug"]: c for c in conflicts_list}
+active_conflicts = [c for c in conflicts_list if c.get("status") == "active"]
+archived_conflicts = [c for c in conflicts_list if c.get("status") == "archived"]
 LATEST = max(reports)
 TODAY = max([day_date(LATEST), timeline[-1]["d"]] + [n["d"] for n in notes[:1]])
 NOW = day_no(TODAY)
@@ -335,9 +342,121 @@ def hubs():
          "Brent crude, US gasoline, the S&P 500 and the VIX since the 2026 Iran war began, from official data.", kind="economics", current="/economics/", wide=True)
 
 
-def facts_html():
-    rows = "".join(f'<li><b>{E(x["value"])}</b><span>{E(x["label"])}</span><small>{E(x["detail"])} <a href="{E(x["url"])}" rel="noopener">{E(x["source"])}</a></small></li>' for x in cfg["facts"])
-    return f'<section class="facts" aria-label="Key figures"><ul>{rows}</ul></section>'
+def facts_html(items=None):
+    src = items if items is not None else cfg["facts"]
+    rows = "".join(f'<li><b>{E(x["value"])}</b><span>{E(x["label"])}</span><small>{E(x["detail"])} <a href="{E(x["url"])}" rel="noopener">{E(x["source"])}</a></small></li>' for x in src)
+    return f'<section class="facts" aria-label="Key figures"><ul>{rows}</ul></section>' if rows else ""
+
+
+def match_conflict_text(c, text):
+    low = text.lower()
+    return any(re.search(r"\b" + re.escape(k.lower()) + r"\b", low) for k in c.get("keywords", []))
+
+
+def conflict_events(c):
+    out = []
+    for e in reversed(timeline):
+        tags = e.get("conflicts") or []
+        if c["slug"] in tags or (not tags and match_conflict_text(c, f'{e["title"]} {e["summary"]}')):
+            out.append(e)
+    return out
+
+
+def conflict_reports(c):
+    out = []
+    for n in sorted(reports, reverse=True):
+        r = reports[n]
+        if r.get("legacy") and c["slug"] != "iran-war":
+            continue
+        blob = f'{r["title"]} {r["description"]} {r.get("body", "")}'
+        if match_conflict_text(c, blob):
+            out.append((n, r))
+    return out
+
+
+def conflict_card(c):
+    st = c.get("status", "active")
+    badge = f'<span class="badge badge-{E(st)}">{E(st.capitalize())}</span>'
+    span = f'{short(D(c["started"]))}, {D(c["started"]).year} to {short(D(c["ended"]))}, {D(c["ended"]).year}' if st == "archived" and c.get("ended") else f'Since {long(D(c["started"]))}'
+    conns = len(c.get("connections", []))
+    meta = f'{E(c["region"])} · {span}' + (f' · {conns} linked connection{"s" if conns != 1 else ""}' if conns else "")
+    return (f'<article class="card conflict-card"><p class="label">{badge} {E(c["region"])}</p>'
+            f'<h3><a href="/conflicts/{E(c["slug"])}.html">{E(c["name"])}</a></h3>'
+            f'<p>{E(c["description"])}</p><p class="meta">{meta}</p></article>')
+
+
+def conflicts_pages():
+    if not conflicts_list:
+        return
+    act_html = "".join(conflict_card(c) for c in active_conflicts) or '<p class="note">No active conflicts currently tracked.</p>'
+    arc_html = "".join(conflict_card(c) for c in archived_conflicts) or '<p class="note">No conflicts have been archived yet. Conflicts move here automatically once a ceasefire or settlement holds for 30 consecutive days with no renewed major fighting.</p>'
+    hub_body = (
+        f'<header class="ph"><h1>Active conflicts &amp; war archive</h1>'
+        f'<p class="stand">Every major active armed conflict tracked by The Wartime Report, with verified figures, timelines, and documented political and economic connections. Concluded wars move to the permanent archive.</p></header>'
+        f'<h2>Active conflicts ({len(active_conflicts)})</h2><div class="grid">{act_html}</div>'
+        f'<h2>Archived conflicts ({len(archived_conflicts)})</h2><div class="grid">{arc_html}</div>'
+        f'<p class="more"><a href="/conflicts/archive.html">View full conflict archive and archival rules</a></p>{SIGNUP}'
+    )
+    page("/conflicts/", "Active conflicts", hub_body,
+         f"Sourced hubs for {len(active_conflicts)} active global conflicts and archived wars, with cross-conflict political and economic connections.",
+         kind="conflicts", current="/conflicts/", wide=True, text="Active conflicts and archive")
+
+    arc_body = (
+        f'<header class="ph"><h1>Conflict archive</h1>'
+        f'<p class="stand">Concluded wars and conflicts whose active fighting has ended. Full timelines, verified facts, and reports remain permanently accessible here.</p></header>'
+        f'<p class="note">Archival rule: an active conflict moves to this archive once a formal settlement, durable ceasefire, or cessation of military operations holds for 30 consecutive days with zero renewed major clashes.</p>'
+        f'<div class="grid">{arc_html}</div><p class="more"><a href="/conflicts/">Back to active conflicts</a></p>'
+    )
+    page("/conflicts/archive.html", "Conflict archive", arc_body,
+         "Permanent archive of concluded wars and conflicts tracked by The Wartime Report.",
+         kind="conflicts", current="/conflicts/", crumbs=[("/", "Home"), ("/conflicts/", "Conflicts")], wide=True, text="Archived conflicts")
+
+    for c in conflicts_list:
+        st = c.get("status", "active")
+        badge = f'<span class="badge badge-{E(st)}">{E(st.capitalize())}</span>'
+        dates = f'Started {tm(D(c["started"]))}' + (f' · Ended {tm(D(c["ended"]))}' if st == "archived" and c.get("ended") else f' · Updated {tm(D(c["updated"]))}')
+        parties = ", ".join(c.get("parties", []))
+        arch_note = f'<p class="note"><b>Archived conflict:</b> {md.inline(c["archive_note"])}</p>' if st == "archived" and c.get("archive_note") else ""
+        conns_rows = []
+        for cn in c.get("connections", []):
+            tgt = cn["target"]
+            if tgt in conflicts_by_slug:
+                tgt_label = f'<a href="/conflicts/{E(tgt)}.html">{E(conflicts_by_slug[tgt]["short_name"])}</a>'
+            elif tgt == "global-economy":
+                tgt_label = '<a href="/economics/">Global economy &amp; markets</a>'
+            else:
+                tgt_label = '<a href="/analysis/">Global politics &amp; diplomacy</a>'
+            conns_rows.append(
+                f'<article class="conn-card"><p class="label">{E(cn.get("kind", "connection").capitalize())} · {tgt_label}</p>'
+                f'<p>{md.inline(cn["summary"])}</p>'
+                f'<p class="meta">Source: <a href="{E(cn["url"])}" rel="noopener">{E(cn["source"])}</a></p></article>'
+            )
+        conns_html = f'<h2>Connections to other conflicts, politics and economics</h2><div class="conn-grid">{"".join(conns_rows)}</div>' if conns_rows else ""
+
+        evs = conflict_events(c)[:12]
+        evs_html = f'<h2>Recent timeline entries</h2><ol class="tl">{"".join(tl_item(e) for e in evs)}</ol><p class="more"><a href="/pages/timeline.html">Full timeline</a></p>' if evs else ""
+
+        reps = conflict_reports(c)[:8]
+        reps_html = (
+            f'<h2>Recent daily briefings</h2><ul class="mini">'
+            + "".join(f'<li>{tm(day_date(n), short)}<a href="/reports/day-{n}.html">Day {n}: {E(r["title"])}</a></li>' for n, r in reps)
+            + '</ul><p class="more"><a href="/reports/">All daily reports</a></p>'
+        ) if reps else ""
+
+        all_sources_md = c["where_it_stands"] + "\n" + "\n".join(f'[{x["source"]}]({x["url"]})' for x in c.get("facts", []) + c.get("connections", []))
+        body = (
+            f'<article class="story"><header><p class="label">{badge} {E(c["region"])}</p>'
+            f'<h1>{E(c["name"])}</h1><p class="stand">{E(c["description"])}</p>'
+            f'<p class="meta">{dates}</p>'
+            f'<p class="meta parties"><b>Key parties:</b> {E(parties)}</p></header>'
+            f'{arch_note}{facts_html(c.get("facts", []))}'
+            f'<div class="prose"><h2>Where it stands</h2>{md.render(c["where_it_stands"])}{conns_html}{evs_html}{reps_html}</div>'
+            f'{sources_block(all_sources_md)}{SHARE}</article>{SIGNUP}'
+        )
+        page(f'/conflicts/{c["slug"]}.html', c["name"], body, c["description"],
+             kind="conflict", date=D(c["started"]), updated=D(c["updated"]),
+             current="/conflicts/", crumbs=[("/", "Home"), ("/conflicts/", "Conflicts")],
+             text=f'{c["name"]} {c["description"]} {strip(md.render(c["where_it_stands"]))}')
 
 
 def static_pages():
@@ -370,6 +489,7 @@ def home():
 <figure class="hero-m">{(ROOT / "assets/map/gulf.svg").read_text()}</figure></section>
 <div class="cols"><section><h2>Latest report</h2>{card(f"/reports/day-{LATEST}.html", f"Day {LATEST}, {tm(day_date(LATEST))}", r["title"], r["description"], "", "lead")}<p class="more"><a href="/reports/">All daily reports</a></p></section>
 <section><h2>Latest events</h2><ul class="mini">{"".join(f'<li>{tm(e["d"], short)}<a href="/reports/day-{day_no(e["d"])}.html">{E(e["title"])}</a></li>' for e in list(reversed(timeline))[:5])}</ul><p class="more"><a href="/pages/timeline.html">Full timeline</a></p></section></div>
+{f'<section><h2>Active conflicts</h2><div class="grid">{"".join(conflict_card(c) for c in active_conflicts)}</div><p class="more"><a href="/conflicts/">All conflicts, connections and archive</a></p></section>' if active_conflicts else ''}
 <section><h2>Understand the war</h2><div class="grid">{"".join(card(url_of(a), KIND[a["kind"]], a["title"], a["description"]) for a in picks)}</div><p class="more"><a href="/analysis/">All analysis</a></p></section>
 {SIGNUP}'''
     page("/", cfg["name"], body, "An independent, sourced record of the 2026 Iran war and major global conflicts: daily reports, a full timeline, analysis and economic data.", wide=True, text="Home")
@@ -396,8 +516,8 @@ def extras():
 def build():
     for a in articles:
         article_page(a)
-    day_pages(); reports_index(); timeline_page(); hubs(); static_pages(); home(); extras()
-    print(f"built {len(pages)} pages, {len(timeline)} timeline entries, day {NOW}")
+    day_pages(); reports_index(); timeline_page(); conflicts_pages(); hubs(); static_pages(); home(); extras()
+    print(f"built {len(pages)} pages, {len(timeline)} timeline entries, {len(active_conflicts)} active conflicts, day {NOW}")
 
 
 if __name__ == "__main__":

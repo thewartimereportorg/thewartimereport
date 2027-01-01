@@ -4,9 +4,15 @@ All published text lives here; `tools/build.py` turns it into HTML. Never edit g
 
 ## timeline/YYYY-MM.json
 A JSON list, oldest first:
-`{"date":"2026-07-08","title":"Ceasefire collapses","summary":"One to three sentences.","category":"military|diplomacy|shipping|economy|politics|humanitarian","major":true,"sources":[{"publisher":"Reuters","url":"https://..."}]}`
+`{"date":"2026-07-08","title":"Ceasefire collapses","summary":"One to three sentences.","category":"military|diplomacy|shipping|economy|politics|humanitarian","major":true,"conflicts":["iran-war"],"sources":[{"publisher":"Reuters","url":"https://..."}]}`
 
-`major` is reserved for events a reader must know (about 3-6 a month).
+`major` is reserved for events a reader must know (about 3-6 a month). `conflicts` is an optional list of slugs from `content/conflicts/`.
+
+## conflicts/<slug>.json
+One JSON object per active or archived war/conflict (`slug` matches filename):
+- Required keys: `slug`, `name`, `short_name`, `region`, `status` (`active` or `archived`), `started` (`YYYY-MM-DD`), `ended` (`null` or `YYYY-MM-DD`), `updated` (`YYYY-MM-DD`), `description` (<=160 chars), `parties` (list), `keywords` (list), `where_it_stands` (Markdown prose with inline source links), `facts` (list of `{value, label, detail, source, url}`), `connections` (list of `{target, kind, summary, source, url}` where `target` is another conflict slug, `global-economy`, or `global-politics`), and `archive_note` (required when `status` is `archived`).
+- **Auto-pickup threshold:** add a new `content/conflicts/<slug>.json` when verified reporting confirms direct state-on-state military strikes or sustained multi-day organized armed clashes with casualties or displacement.
+- **Auto-archive threshold:** switch `status` to `archived`, set `ended` and `archive_note` when a formal settlement, durable ceasefire, or cessation of military operations holds for 30 consecutive days with no renewed major clashes.
 
 ## articles/<slug>.md and reports/day-<N>.md
 Front matter between `---` lines, one `key: value` per line, then Markdown.

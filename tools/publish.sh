@@ -11,7 +11,7 @@ git merge-base --is-ancestor origin/staging HEAD || { echo "FAIL staging is behi
 [ "$(git rev-parse origin/main)" = "$(git merge-base origin/main HEAD)" ] || { echo "FAIL main has commits that staging lacks"; exit 1; }
 
 # A run may add to the record. It may not shrink it or touch anything outside the content folders.
-OUT=(index.html 404.html feed.xml sitemap.xml reports pages analysis months economics investigations assets/js/search-index.json)
+OUT=(index.html 404.html feed.xml sitemap.xml reports pages analysis months economics investigations conflicts assets/js/search-index.json)
 IN=(content data/markets)
 STRAY=$(git status --porcelain -- . $(printf ":(exclude)%s " "${OUT[@]}" "${IN[@]}") | head -5)
 [ -z "$STRAY" ] || { echo "FAIL unexpected changes outside content/:"; echo "$STRAY"; exit 1; }

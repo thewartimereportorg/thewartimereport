@@ -1,0 +1,69 @@
+{
+  "slug": "russia-ukraine",
+  "name": "Russia-Ukraine War",
+  "short_name": "Russia-Ukraine",
+  "region": "Eastern Europe",
+  "status": "active",
+  "started": "2022-02-24",
+  "ended": null,
+  "updated": "2027-01-01",
+  "description": "Russia's full-scale war in Ukraine, long-range missile and drone exchanges, holiday ceasefires, prisoner swaps, and strikes on energy infrastructure.",
+  "parties": [
+    "Ukraine",
+    "Russia"
+  ],
+  "keywords": [
+    "ukraine",
+    "russia",
+    "kyiv",
+    "moscow",
+    "zelensky",
+    "zelenskyy",
+    "putin",
+    "donetsk",
+    "kharkiv",
+    "odesa",
+    "bryansk"
+  ],
+  "where_it_stands": "Heavy missile and drone barrages punctuated brief US-brokered 48-hour holiday pauses at Christmas and New Year's. Both sides traded accusations of frontline violations on January 1 while refraining from deep strikes during the New Year pause, [RFE/RL reported](https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html). Ukraine confirmed operational use of its domestic FP-7 ballistic missile and said 3,738 Ukrainians returned from captivity in 2026, [The Kyiv Independent reported](https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/), while Moscow set its 2027 conscription target at 286,000 men.",
+  "facts": [
+    {
+      "value": "286,000",
+      "label": "Russia 2027 draft target",
+      "detail": "Year-round conscription decree signed December 25, up 25,000 from 2026.",
+      "source": "Caspian Post",
+      "url": "https://caspianpost.com/regions/russia-sets-2027-military-conscription-target-at-286-000"
+    },
+    {
+      "value": "3,738",
+      "label": "Ukrainians freed in 2026",
+      "detail": "Returned from Russian captivity across 2026 exchanges, per Zelenskyy.",
+      "source": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/"
+    },
+    {
+      "value": "700",
+      "label": "Soldiers swapped Dec 30 to 31",
+      "detail": "Two consecutive 350-for-350 stages mediated by the US and UAE via Belarus.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/31/ukraine-russia-each-free-350-more-prisoners-in-final-stage-of-holiday-swap/"
+    }
+  ],
+  "connections": [
+    {
+      "target": "iran-war",
+      "kind": "diplomacy",
+      "summary": "The United States and the United Arab Emirates mediated the late-December Russia-Ukraine prisoner swaps even as Gulf states confronted Iranian shipping strikes in Hormuz.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/31/ukraine-russia-each-free-350-more-prisoners-in-final-stage-of-holiday-swap/"
+    },
+    {
+      "target": "global-economy",
+      "kind": "economy",
+      "summary": "Ukraine's General Staff claimed its 2026 deep strikes hit 32 Russian oil and gas processing plants, compounding global crude market tightness already driven by the Hormuz blockade.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/31/ukraine-says-2026-deep-strikes-idled-over-45-percent-of-russias-refining-capacity/"
+    }
+  ],
+  "archive_note": null
+}
