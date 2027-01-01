@@ -1,0 +1,81 @@
+name: CI & Post-Deploy Verification
+
+on:
+  pull_request:
+    branches: [staging, main]
+  push:
+    branches: [staging, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Build & Validate Site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate content sources
+        run: python3 tools/check.py --content-only
+
+      - name: Rebuild site deterministically
+        run: python3 tools/build.py
+
+      - name: Verify generated files match committed output
+        run: |
+          if ! git diff --quiet; then
+            echo "FAIL: generated site files are out of sync with content/. Run python3 tools/build.py before pushing."
+            git status --short
+            exit 1
+          fi
+
+      - name: Validate full HTML, internal links, RSS, sitemap, and timeline
+        run: python3 tools/check.py
+
+      - name: Live link check on changed content files
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD -- 'content/reports/*.md' 'content/articles/*.md' 'content/markets/*.md' || true)
+          else
+            CHANGED=$(git diff --name-only HEAD~1 HEAD -- 'content/reports/*.md' 'content/articles/*.md' 'content/markets/*.md' 2>/dev/null || true)
+          fi
+          for f in $CHANGED; do
+            if [ -f "$f" ]; then
+              echo "Checking external links in $f"
+              python3 tools/check.py --links "$f"
+            fi
+          done
+
+  post-deploy-health:
+    name: Live Site Health Check (post-main)
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Wait for GitHub Pages deployment to propagate
+        run: sleep 45
+
+      - name: Run live site health check
+        run: python3 tools/health_check.py
