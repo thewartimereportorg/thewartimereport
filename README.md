@@ -35,4 +35,4 @@ tools/publish.sh "message"          # build, check, commit and publish
 
 ## Corrections
 
-If you find an error, please [open an issue](https://github.com/thewartimereport/thewartimereport.github.io/issues). Past corrections are listed on the [corrections page](https://thewartimereport.com/pages/corrections.html).
+If you find an error, please [open an issue](https://github.com/thewartimereportorg/thewartimereport/issues). Past corrections are listed on the [corrections page](https://thewartimereport.com/pages/corrections.html).

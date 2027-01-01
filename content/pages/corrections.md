@@ -15,7 +15,7 @@ Among the claims we found no evidence for:
 - A declaration on July 20 that the Strait of Hormuz was free of mines. The US was bombing Iran nightly at that time.
 - Reports that the carrier USS Theodore Roosevelt had gone home and that USS George H.W. Bush was in maintenance. Both were deployed to the Arabian Sea in December.
 
-Each withdrawn page now shows the sourced timeline for that date instead. The original text remains in the project's [public change history](https://github.com/thewartimereport/thewartimereport.github.io/commits/main).
+Each withdrawn page now shows the sourced timeline for that date instead. The original text remains in the project's [public change history](https://github.com/thewartimereportorg/thewartimereport/commits/main).
 
 ## Other changes made that day
 
@@ -24,6 +24,6 @@ Each withdrawn page now shows the sourced timeline for that date instead. The or
 - **Early reports and investigations.** We rechecked Days 1 to 36 and the three investigations. Individual corrections are listed below. We also reworded several loaded headlines and labelled file photos as such.
 - **Checks.** A report can no longer be published without links to its sources, and one that repeats the day before is rejected.
 
-To report an error, [open an issue on GitHub](https://github.com/thewartimereport/thewartimereport.github.io/issues).
+To report an error, [open an issue on GitHub](https://github.com/thewartimereportorg/thewartimereport/issues).
 
 ## Corrections by page

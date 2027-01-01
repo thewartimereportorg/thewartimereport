@@ -2,7 +2,7 @@
 title: About
 description: Who makes The Wartime Report, how it is written, and what its limits are.
 ---
-The Wartime Report is an independent record of the war that began when the United States and Israel attacked Iran on February 28, 2026. It publishes a daily report, a sourced timeline, longer analysis and economic data. It has no ties to any government, military or political party.
+The Wartime Report is an independent record of the war that began when the United States and Israel attacked Iran on February 28, 2026, alongside sourced daily updates on other major global conflicts. It publishes a daily report, a sourced timeline, longer analysis and economic data. It has no ties to any government, military or political party.
 
 The site is maintained by agrimshar.
 
@@ -27,8 +27,8 @@ We have made serious mistakes, including {{withdrawn}} daily reports that we wit
 
 ## What is public
 
-The site's text, data, build code and full change history are on [GitHub](https://github.com/thewartimereport/thewartimereport.github.io). Market figures come from [FRED](https://fred.stlouisfed.org/), the Federal Reserve Bank of St. Louis database. The map uses [Natural Earth](https://www.naturalearthdata.com/) coastlines.
+The site's text, data, build code and full change history are on [GitHub](https://github.com/thewartimereportorg/thewartimereport). Market figures come from [FRED](https://fred.stlouisfed.org/), the Federal Reserve Bank of St. Louis database. The map uses [Natural Earth](https://www.naturalearthdata.com/) coastlines.
 
 ## Contact
 
-Report an error or suggest a source by [opening an issue](https://github.com/thewartimereport/thewartimereport.github.io/issues). You can also find us on [X](https://x.com/wartimereport), [Bluesky](https://bsky.app/profile/wartimereport.bsky.social) and [Telegram](https://t.me/wartimereport).
+Report an error or suggest a source by [opening an issue](https://github.com/thewartimereportorg/thewartimereport/issues). You can also find us on [X](https://x.com/wartimereport) and [Bluesky](https://bsky.app/profile/wartimereport.bsky.social).
