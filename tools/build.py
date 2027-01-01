@@ -372,7 +372,7 @@ def home():
 <section><h2>Latest events</h2><ul class="mini">{"".join(f'<li>{tm(e["d"], short)}<a href="/reports/day-{day_no(e["d"])}.html">{E(e["title"])}</a></li>' for e in list(reversed(timeline))[:5])}</ul><p class="more"><a href="/pages/timeline.html">Full timeline</a></p></section></div>
 <section><h2>Understand the war</h2><div class="grid">{"".join(card(url_of(a), KIND[a["kind"]], a["title"], a["description"]) for a in picks)}</div><p class="more"><a href="/analysis/">All analysis</a></p></section>
 {SIGNUP}'''
-    page("/", cfg["name"], body, "An independent, sourced record of the 2026 Iran war: daily reports, a full timeline, analysis and economic data.", wide=True, text="Home")
+    page("/", cfg["name"], body, "An independent, sourced record of the 2026 Iran war and major global conflicts: daily reports, a full timeline, analysis and economic data.", wide=True, text="Home")
 
 
 def extras():
@@ -385,7 +385,7 @@ def extras():
     items = sorted(items, key=lambda k: (pages[k]["date"], k), reverse=True)[:60]
     feed = "".join(f'<item><title>{E(pages[k]["title"])}</title><link>{SITE}{k}</link><guid>{SITE}{k}</guid><description>{E(pages[k]["desc"])}</description><pubDate>{rfc(pages[k]["date"])}</pubDate></item>\n' for k in items)
     (ROOT / "feed.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
-        f'<title>{cfg["name"]}</title><link>{SITE}/</link><description>A sourced record of the 2026 Iran war.</description><language>en</language><lastBuildDate>{rfc(str(TODAY))}</lastBuildDate><atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n{feed}</channel></rss>\n')
+        f'<title>{cfg["name"]}</title><link>{SITE}/</link><description>An independent, sourced record of the 2026 Iran war and major global conflicts.</description><language>en</language><lastBuildDate>{rfc(str(TODAY))}</lastBuildDate><atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n{feed}</channel></rss>\n')
     urls = "".join(f"<url><loc>{SITE}{k}</loc><lastmod>{p['updated']}</lastmod></url>\n" for k, p in pages.items() if p["index"])
     (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     idx = [dict(t=p["title"], u=k, d=p["desc"], k=p["type"], w=p["date"], b=p["text"][:6000]) for k, p in pages.items() if p["index"] and k != "/"]

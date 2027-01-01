@@ -95,7 +95,7 @@
     try {
       const r = await fetch('https://wartime-subscribe.thewartimereport.workers.dev', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: f.elements.email.value.trim() }) });
       const d = await r.json(); if (!r.ok || !d.success) throw 0;
-      msg.textContent = 'Done. Check your inbox to confirm.'; f.reset();
+      msg.textContent = 'Subscribed. You will get the next daily report.'; f.reset();
     } catch { msg.textContent = 'That did not go through. Please try again in a minute.'; }
     btn.disabled = false;
   }));
