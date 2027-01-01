@@ -1,0 +1,70 @@
+[
+  {
+    "date": "2027-01-01",
+    "title": "Trump says no Iran strike is imminent after overnight blast reports denied",
+    "summary": "Speaking at Mar-a-Lago on New Year's Eve, President Donald Trump said no new strike on Iran was imminent while repeatedly warning that Tehran was misbehaving. US Central Command officials denied Iranian media reports of American strikes near Bandar Abbas and Qeshm Island.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
+      },
+      {
+        "publisher": "Asharq Al-Awsat",
+        "url": "https://english.aawsat.com/world/5359105-trump-says-no-attacks-imminent-iran-%E2%80%98misbehaving%E2%80%99"
+      },
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/trump-says-no-new-iran-strike-is-imminent/"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "UNIFIL begins yearlong phased withdrawal from southern Lebanon",
+    "summary": "The UN peacekeeping mission in southern Lebanon formally entered its 12-month drawdown period on January 1 under Security Council Resolution 2844. Peacekeepers retain limited transitional duties including demining, engineering support for the Lebanese Armed Forces, and maritime assistance.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "UNIFIL",
+        "url": "https://unifil.unmissions.org/en/news/unifils-drawdown-and-withdrawal-what-will-continue-and-what-comes-next"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Unknown projectile triggers explosion near tanker north of Sohar, Oman",
+    "summary": "UKMTO reported that a commercial tanker sailing about nine nautical miles north of Sohar experienced an explosion caused by an unknown projectile, with no crew injuries reported. Separately, the Saudi-led coalition reported intercepting Houthi missiles, two drones, and an explosives-laden boat in the southern Red Sea.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Azernews",
+        "url": "https://www.azernews.az/region/270238.html"
+      },
+      {
+        "publisher": "Saudi Gazette",
+        "url": "https://saudigazette.com.sa/article/667367/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-and-drones-launched-toward-riyadh-and-western-regions"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Israeli airstrikes and gunfire kill 10 Palestinians across Gaza",
+    "summary": "Local rescue services and hospitals reported that 10 Palestinians, including two children, were killed early on New Year's Day in Gaza City's Al-Tuffah neighborhood and near Deir al-Balah. Israel's military said it conducted two strikes against militants without providing details.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Asharq Al-Awsat",
+        "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-10-including-two-children"
+      },
+      {
+        "publisher": "WAFA",
+        "url": "https://english.wafa.ps/Pages/Details/178292"
+      }
+    ]
+  }
+]

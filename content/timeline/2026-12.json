@@ -785,5 +785,541 @@
         "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Iran links Strait of Hormuz reopening to an end to U.S. military operations",
+    "summary": "Speaking during a visit to Tashkent, Uzbekistan, Iranian Foreign Minister Abbas Araghchi said reopening the Strait of Hormuz depends on Washington halting military operations and accepting Tehran's conditions to end the war. The same day, IRGC spokesman Gen. Hossein Mohebbi warned that renewed U.S. airstrikes would provoke retaliation against American artificial intelligence infrastructure in the region.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "TVC News",
+        "url": "https://www.tvcnews.tv/iran-links-strait-of-hormuz-reopening-to-us-ending-aggression-halting-war/"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Commercial tanker struck by unknown projectile off Al Jubail, Saudi Arabia",
+    "summary": "An unidentified projectile struck a commercial tanker 66 nautical miles northeast of Al Jubail on Saudi Arabia's Gulf coast at 12:30 UTC, prompting UKMTO Warning 270-26. The onboard fire was extinguished, all crew members were reported safe, and no group claimed responsibility.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "GCC Freight",
+        "url": "https://gcc-freight.com/en/blog/jubail-tanker-strikes-saudi-landbridge/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Kataib Hezbollah claims drone attack launched from Iraq against U.S. base in Kuwait",
+    "summary": "The Iran-backed Iraqi militia Kataib Hezbollah claimed responsibility for a Thursday drone attack targeting a U.S. base in neighboring Kuwait, calling it retaliation for a strike that killed one of its commanders and three Iranians. Kuwait's Foreign Ministry confirmed the drones were launched from Iraqi territory and condemned the attack as a dangerous escalation.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "The Hindu",
+        "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Houthis capture strategic Mount al-Arous overlooking Yemen's besieged city of Taiz",
+    "summary": "Yemeni government officials reported that Houthi forces seized Mount al-Arous, the highest point in Taiz province, following fighting that killed more than 100 combatants on both sides. U.N. Secretary-General Antonio Guterres warned that one million residents in Taiz are effectively trapped and cut off from essential supplies.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612257164"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Russia launches ballistic missile and drone barrage on Kyiv after Christmas truce expires",
+    "summary": "Within an hour of a 48-hour U.S.-brokered Christmas ceasefire expiring late December 25, Russian forces struck Kyiv with ballistic missiles and launched 73 drones across Ukraine. Emergency services reported one person killed and 13 hospitalized in the capital, while water supplies were cut across the left bank of the Dnipro River and parts of the right bank.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+      },
+      {
+        "publisher": "WXXI News",
+        "url": "https://www.wxxinews.org/npr-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Houthi cruise missile debris kills two women and injures 24 in Riyadh",
+    "summary": "Saudi authorities reported that falling shrapnel from an intercepted Houthi cruise missile killed an Egyptian woman and a Syrian woman and wounded 24 people in Riyadh, marking the first conflict-related deaths in the capital since October. The same day, Yemeni officials and medical sources reported seven displaced civilians killed in a Houthi drone strike on a school shelter in Taiz.",
+    "category": "humanitarian",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "WMBD Radio",
+        "url": "https://wmbdradio.com/2026/12/26/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say/"
+      },
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/26/yemen-army-says-houthi-drone-strike-on-taiz-school-shelter-killed-7/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Kataib Hezbollah threatens U.S. Embassy in Baghdad as Iraq enters maximum alert",
+    "summary": "After Iraqi forces arrested several Kataib Hezbollah commanders and fighters overnight, the militia warned residents to move at least 250 meters from the U.S. Embassy in Baghdad's Green Zone. Iraq placed its military on maximum alert and vowed an iron-fist response, while a senior Iraqi delegation led by Hadi al-Amiri arrived in Tehran for urgent security talks.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/"
+      },
+      {
+        "publisher": "RFE/RL",
+        "url": "https://www.rferl.org/a/iraq-delegation-iran-kuwait-tanker-attack/33928245.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Israel kills Hezbollah military chief Bilal Abu Issa in strike south of Beirut",
+    "summary": "An Israeli airstrike hit a residential building in Dohat al-Hoss south of Beirut, killing Hezbollah military chief of staff Mohammad Ali Sharaf, known as Bilal Abu Issa. It was the first Israeli strike near the Lebanese capital since Prime Minister Gadi Eisenkot took office, and Israeli officials said they notified Washington in advance.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+      },
+      {
+        "publisher": "Middle East Eye",
+        "url": "https://www.middleeasteye.net/news/lebanon-braces-turbulent-new-year-hezbollah-standoff-collides-israeli-escalation"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Second tanker hit off Al Jubail as Saudi coalition strikes tankers at Ras Isa",
+    "summary": "UKMTO logged a second consecutive northern Gulf attack in Warning 271-26 after an unknown projectile struck a tanker's engine room 69 nautical miles northeast of Al Jubail, causing an upper-deck fire with all crew safe. Separately, satellite imagery confirmed damage to multiple tankers at Yemen's Houthi-held Ras Isa fuel port following claimed Saudi coalition airstrikes.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "GCC Freight",
+        "url": "https://gcc-freight.com/en/blog/jubail-tanker-strikes-saudi-landbridge/"
+      },
+      {
+        "publisher": "The Maritime Executive",
+        "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Hezbollah confirms killing of military chief Bilal Abu Issa near Beirut",
+    "summary": "Hezbollah confirmed that an Israeli airstrike on an apartment building in Dohet al-Hoss in Mount Lebanon killed its chief of staff, Bilal Abu Issa. Israel said the strike targeted the commander overseeing Hezbollah's post-war military rebuilding, while Iran condemned the attack as a violation of Lebanese sovereignty.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Georgia Public Broadcasting",
+        "url": "https://www.gpb.org/news/2026/12/27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      },
+      {
+        "publisher": "Xinhua",
+        "url": "https://english.news.cn/20261227/5665581c40d5414c897314ae6f82a365/c.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Intercepted Houthi missile debris kills two women in Riyadh",
+    "summary": "Saudi Arabia's civil defense agency said falling debris from an intercepted Houthi cruise missile killed two women and injured 24 people in Riyadh, marking the first fatalities in the Saudi capital linked to the conflict since October. Separately, Houthi-run television reported casualties from a strike on a market in Yemen's Taiz governorate.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/"
+      },
+      {
+        "publisher": "The Hindu",
+        "url": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Iraq places forces on maximum alert before Kataib Hezbollah orders stand-down",
+    "summary": "Iraq raised all military and security units to maximum combat readiness after Kataib Hezbollah threatened the US embassy area in Baghdad and businesses linked to Prime Minister Ali al-Zaidi following militia arrests. At dawn on Sunday, Kataib Hezbollah ordered its fighters to hold off from action as Iraqi and Iranian mediation took hold.",
+    "category": "politics",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
+      },
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Projectile hits tanker in Strait of Hormuz as December tally reaches 16 vessels",
+    "summary": "The United Kingdom Maritime Trade Operations agency reported that an unidentified projectile struck a commercial tanker 18 nautical miles northeast of Khasab, Oman, with all crew reported safe. The Joint Maritime Information Center kept its threat level at severe after counting 16 vessels hit in the strait since December 1.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612277424"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Reports reveal US letter from Vance and Bessent proposing direct talks with Iran",
+    "summary": "Media reports disclosed that US Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a December 5 message urging direct talks within days to avoid further escalation. The proposal bypassed regional mediators and excluded upfront relief on sanctions or the US naval blockade.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/"
+      },
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612278021"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "US military strikes military warehouses in Havana over alleged Cuban drone program",
+    "summary": "At 2 a.m. Eastern, US forces operating outside Cuban airspace struck four warehouse units at a military facility and naval shipyard in the Port of Havana. President Donald Trump said the site built attack drones threatening the United States, while Cuban President Miguel Diaz-Canel reported one injury and denied developing offensive weapons.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Iran rejects US direct talks terms, demanding end to sanctions and blockade",
+    "summary": "Iranian Foreign Ministry spokesperson Esmaeil Baghaei publicly rejected Washington's proposal for direct talks because it excluded sanctions relief and the US naval blockade from initial discussions. Baghaei said Tehran had already replied via intermediaries and insisted sanctions, the blockade, and fighting on all fronts must end before talks start.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Geo News",
+        "url": "https://www.geo.tv/latest/696775-iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended"
+      },
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612285828"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Three vessels struck in Strait of Hormuz as US destroys Iranian sea drone",
+    "summary": "UKMTO reported two outbound tankers struck by projectiles off Oman, injuring one crew member, while Qatar's Nakilat confirmed its Q-Max LNG carrier Bu Samra was damaged by multiple unidentified objects with no crew injuries. Late Monday, US Central Command said a US aircraft destroyed an IRGC sea drone suspected of laying mines in the strait.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Ship & Bunker",
+        "url": "https://shipandbunker.com/news/world/602478-tanker-struck-while-sailing-out-of-strait-of-hormuz"
+      },
+      {
+        "publisher": "gCaptain",
+        "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/"
+      },
+      {
+        "publisher": "Marine Insight",
+        "url": "https://www.marineinsight.com/us-aircraft-destroys-iranian-sea-drone-hormuz/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Senior Yemeni commander Major-General Hamdi Shukri killed in Taiz fighting",
+    "summary": "Yemen's internationally recognized government announced that Major-General Hamdi Shukri, commander of the Fourth Military Region, was killed while leading operations to break the Houthi siege of Taiz. Houthi military spokesman Yahya Saree claimed responsibility for targeting Shukri on Sunday.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Gaza Health Ministry says Palestinian war death toll reaches 75,000",
+    "summary": "Gaza's Health Ministry announced that the Palestinian death toll from the war reached 75,000, including 1,850 killed since the October 2025 ceasefire took effect. The ministry said the 75,000th fatality was a Rantisi Hospital nurse shot in northern Gaza City, while the Israeli military said troops fired on a suspect who crossed the withdrawal line.",
+    "category": "humanitarian",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "KSAT",
+        "url": "https://www.ksat.com/news/world/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "US destroys Iranian sea drone as December shipping attacks hit wartime peak",
+    "summary": "US Central Command struck an Iranian Revolutionary Guard sea drone suspected of trying to lay mines in the Strait of Hormuz, while UKMTO reported new tanker incidents off Oman and south of Al Faw, Iraq. Indian officials confirmed a seafarer died after a drone hit the MV Ocean Freedom, and UANI reported that December attacks surpassed every previous monthly total of the war.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "United Against Nuclear Iran",
+        "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-29-2026"
+      },
+      {
+        "publisher": "Gulf News",
+        "url": "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+      },
+      {
+        "publisher": "The Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40075221"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Iraq orders integration of Iran-backed Nujaba militia into state forces",
+    "summary": "Prime Minister Ali al-Zaidi ordered units of Harakat Hezbollah al-Nujaba to integrate into the Popular Mobilization Forces under Baghdad's push to bring armed factions under state control before a June 2027 deadline. The order followed weeks of tension with Kataib Hezbollah and Tehran.",
+    "category": "politics",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "FDD's Long War Journal",
+        "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php"
+      },
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/29/fight-to-disarm-irans-proxies-nears-climax-across-middle-east/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Yemen's Fourth Military Region commander killed near Taiz as Houthis warn Saudi Red Sea ports",
+    "summary": "Yemen's presidency announced the death of Maj. Gen. Hamdi Shukri during an offensive to break the Houthi siege of Taiz, while the Houthis claimed they killed him in a targeted operation. Late Tuesday, the Houthis claimed strikes on Saudi energy sites in Najran, Jazan and Yanbu and called for the immediate evacuation of seven Saudi Red Sea ports.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/29/yemen-commander-killed-taiz/"
+      },
+      {
+        "publisher": "Reuters via WHTC",
+        "url": "https://whtc.com/2026/12/29/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "US and Israeli security teams hold Iran talks in Cincinnati as Brent settles below $90",
+    "summary": "Vice President JD Vance and envoy Steve Witkoff scheduled talks with Israeli National Security Adviser Nitzan Alon in Cincinnati on next steps in the Iran war, while Tehran insisted sanctions and the US naval blockade must end before negotiations. Brent crude settled down 0.87 percent at $89.37 a barrel despite the Gulf tanker attacks.",
+    "category": "diplomacy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+      },
+      {
+        "publisher": "i24NEWS",
+        "url": "https://www.i24news.tv/en/news/international/artc-us-destroys-iranian-sea-drone-suspected-of-trying-to-lay-mines-in-the-strait-of-hormuz-live-blog"
+      },
+      {
+        "publisher": "The Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40075221"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Trump convenes national security chiefs at Mar-a-Lago to weigh new Iran strikes",
+    "summary": "President Donald Trump met Defense Secretary Pete Hegseth, Joint Chiefs Chairman Dan Caine and other senior aides to consider renewed strikes on Iran, including the Pickaxe Mountain nuclear site. The same day, a Washington Post report citing US intelligence assessments said Iran still held more than 70 percent of its pre-war missile and launcher stocks.",
+    "category": "military",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
+      },
+      {
+        "publisher": "The Indian Express",
+        "url": "https://indianexpress.com/article/world/iran-us-war-donald-trump-strikes-hormuz-explained-11028566/"
+      },
+      {
+        "publisher": "Iran International",
+        "url": "https://www.iranintl.com/en/202612309992"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Tankers struck in Strait of Hormuz and at Saudi Aramco's Jazan refinery",
+    "summary": "UKMTO reported separate projectile hits on an inbound tanker in the Strait of Hormuz and a tanker at Saudi Aramco's Jazan refinery, identified by Vanguard as the Liberian-flagged Ursus Arctos, with all crew safe in both incidents. The Saudi-led coalition said it intercepted two Houthi cruise missiles and two drones and vowed a military response.",
+    "category": "shipping",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+      },
+      {
+        "publisher": "Reuters via KFGO",
+        "url": "https://kfgo.com/2026/12/29/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats/"
+      },
+      {
+        "publisher": "Turkiye Today",
+        "url": "https://www.turkiyetoday.com/region/houthis-say-they-hit-oil-tanker-and-three-more-saudi-targets-after-jazan-drone-strike-3235582"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Israel strikes bus in northern Lebanon's Tripoli in rare deep-penetration attack",
+    "summary": "An Israeli drone struck a Syrian-registered bus on the Beddawi highway near Tripoli, marking Israel's first attack in northern Lebanon since the June ceasefire. Israel said the vehicle carried weapons from Syria for Hezbollah, while Hezbollah rejected the claim and the Lebanese army said an initial inspection found no weapons or ammunition.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Reuters via Cyprus Mail",
+        "url": "https://cyprus-mail.com/2026/12/30/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-for-hezbollah"
+      },
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/israel-strikes-bus-tripoli/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Brent drops 2.6 percent to $87.03 after surprise US crude stock build",
+    "summary": "Brent crude settled down 2.62 percent at $87.03 a barrel and WTI fell 3.26 percent to $76.36 after the US Energy Information Administration reported a 5-million-barrel weekly rise in commercial crude inventories. Oil flows through the Strait of Hormuz remained down at 69 percent of pre-war levels.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40075254"
+      },
+      {
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "IDF releases 2026 operational summary claiming 10,800 strikes in Iran",
+    "summary": "Israel's military published its year-end tally, saying it carried out about 10,800 strikes on more than 4,000 targets in Iran and dismantled roughly 250 air defense systems during 2026. The figures are the military's own and could not be independently verified.",
+    "category": "military",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/israel-says-it-carried-out-10800-strikes-in-iran-in-2026-war/"
+      },
+      {
+        "publisher": "JNS",
+        "url": "https://www.jns.org/news/israel-news/idf-releases-annual-operational-summary-for-2026"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Saudi-led coalition says it cleared 26 drifting Houthi mines in the Red Sea",
+    "summary": "Coalition spokesman Maj. Gen. Turki al-Maliki announced that naval forces located and removed 26 drifting naval mines in the southern Red Sea, accusing Iran-backed Houthi rebels of laying them along international shipping routes. Separately, Iran's navy claimed without independent verification that seven tankers hit mines east of the Strait of Hormuz.",
+    "category": "shipping",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "The New Region",
+        "url": "https://thenewregion.com/posts/7589/saudi-led-coalition-accuses-houthis-of-planting-naval-mines-in-international-waters"
+      },
+      {
+        "publisher": "Daily News Egypt",
+        "url": "https://africa.dailynewsegypt.com/hormuz-tankers-trump-strikes/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Iran warns it is locked and loaded after Mar-a-Lago strike talks",
+    "summary": "Iranian Foreign Minister Abbas Araghchi warned in Minab that Iran's armed forces are locked and loaded and more ready than ever following reports that President Donald Trump met top national security aides to weigh renewed strikes. Qatari Emir Sheikh Tamim bin Hamad Al Thani spoke with Trump by phone to urge de-escalation and freedom of navigation.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "The Irish Times",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/31/iran-says-it-is-locked-and-loaded-after-reports-trump-is-planning-large-scale-attack/"
+      },
+      {
+        "publisher": "Middle East Eye",
+        "url": "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks"
+      },
+      {
+        "publisher": "Middle East Eye",
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatari-emir-trump-discuss-efforts-de-escalate-tensions-statement-says"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Brent crude surges 7.1 percent to $90.33 on final trading day of 2026",
+    "summary": "Front-month Brent crude rose $6.01 to settle at $90.33 a barrel on reports that Washington was weighing fresh strikes on Iran. The move left Brent up 48.4 percent for 2026, its largest annual gain since 2021.",
+    "category": "economy",
+    "major": false,
+    "sources": [
+      {
+        "publisher": "Clash Report",
+        "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
+      },
+      {
+        "publisher": "Global Oil Shock",
+        "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "UNIFIL peacekeeping mandate concludes in southern Lebanon",
+    "summary": "The decades-old peacekeeping mandate of the United Nations Interim Force in Lebanon formally ended on December 31 under Security Council Resolutions 2790 and 2844, clearing the way for a 12-month drawdown beginning January 1.",
+    "category": "diplomacy",
+    "major": true,
+    "sources": [
+      {
+        "publisher": "UNIFIL",
+        "url": "https://unifil.unmissions.org/en/news/unifils-drawdown-and-withdrawal-what-will-continue-and-what-comes-next"
+      }
+    ]
   }
 ]
