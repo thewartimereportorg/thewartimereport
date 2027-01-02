@@ -6,7 +6,7 @@
   "status": "active",
   "started": "2023-10-07",
   "ended": null,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "description": "Ongoing military strikes and casualties in Gaza despite the October 2025 ceasefire, West Bank violence, and Israeli-Hezbollah hostilities in Lebanon.",
   "parties": [
     "Israel",
@@ -24,14 +24,14 @@
     "unifil",
     "lebanon"
   ],
-  "where_it_stands": "Deadly clashes continue across Gaza despite the ceasefire in place since October 2025. Gaza's Health Ministry announced on December 28 that the war's Palestinian death toll had reached [75,000](https://www.ksat.com/news/world/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/), and New Year's Day strikes and gunfire killed 10 more Palestinians across Gaza City and Deir al-Balah, [Asharq Al-Awsat reported](https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-10-including-two-children). In Lebanon, Israel killed Hezbollah military chief Bilal Abu Issa near Beirut in late December as UNIFIL's mandate expired on December 31.",
+  "where_it_stands": "Deadly clashes continue across Gaza despite the October 2025 ceasefire. Israeli strikes across the strip killed at least 20 Palestinians on January 1, Palestinian officials reported, the highest single-day toll since Prime Minister Gadi Eisenkot took office on December 10, while Israel's military said it killed more than five Hamas and Islamic Jihad operatives on Friday and Gaza's cumulative war toll surpassed 75,000, [The Independent reported via Reuters](https://www.independent.co.uk/news/world/middle-east/israeli-strikes-gaza-ceasefire-eisenkot-b3111166.html). In Lebanon, as UNIFIL began its 12-month drawdown following its December 31 mandate expiration, Prime Minister Nawaf Salam and Lebanese leaders warned against Lebanon being drawn into the renewed US-Israel-Iran war while Israel threatened harsh retaliation for any attack launched from Lebanon, [L'Orient Today](https://today.lorientlejour.com/article/1559357/us-israel-strike-iran-explosions-heard-in-tehran-isfahan-and-mashhad-live.html) and [Al-Monitor](https://www.al-monitor.com/originals/2027/01/middle-east-war-reignites-major-us-israeli-strikes-iran-retaliation) reported.",
   "facts": [
     {
-      "value": "75,000",
+      "value": "75,000+",
       "label": "Gaza Palestinian death toll",
-      "detail": "Health Ministry cumulative count reported December 28, including 1,850 since the October 2025 ceasefire.",
-      "source": "KSAT / AP",
-      "url": "https://www.ksat.com/news/world/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/"
+      "detail": "Health Ministry cumulative count surpassed this week, including more than 1,800 since the October 2025 ceasefire.",
+      "source": "Reuters via The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/israeli-strikes-gaza-ceasefire-eisenkot-b3111166.html"
     },
     {
       "value": "1,535",
@@ -52,9 +52,9 @@
     {
       "target": "iran-war",
       "kind": "military",
-      "summary": "Israel's operations against Hezbollah in Lebanon and Hamas in Gaza run alongside direct US-Israeli planning on renewed strikes against Iran.",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+      "summary": "Renewed US-Israeli strikes on Iran on January 2 prompted Lebanese leaders to warn against regional spillover while Israel threatened harsh retaliation for any attack from Lebanon and Air France suspended Beirut and Tel Aviv flights through January 4.",
+      "source": "L'Orient Today",
+      "url": "https://today.lorientlejour.com/article/1559357/us-israel-strike-iran-explosions-heard-in-tehran-isfahan-and-mashhad-live.html"
     },
     {
       "target": "global-politics",

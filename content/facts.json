@@ -1,30 +1,30 @@
 [
- {
-  "value": "25",
-  "label": "US service members dead",
-  "detail": "All causes, Pentagon count reported December 18.",
-  "source": "NewsNation",
-  "url": "https://www.yahoo.com/news/us/articles/data-shows-25-us-members-023852637.html"
- },
- {
-  "value": "13 ships",
-  "label": "attacked in one week",
-  "detail": "December 14 to 20, a record for the war.",
-  "source": "BBC Verify",
-  "url": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829"
- },
- {
-  "value": "175 ships",
-  "label": "turned back by the US blockade",
-  "detail": "Since July, by CENTCOM's count on December 22.",
-  "source": "gCaptain",
-  "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
- },
- {
-  "value": "$90.33",
-  "label": "a barrel of Brent crude",
-  "detail": "December 31, 2026 settlement, up 48.4 percent on the year.",
-  "source": "Clash Report",
-  "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
- }
+  {
+    "value": "25",
+    "label": "US service members dead",
+    "detail": "All causes, Pentagon count reported December 18.",
+    "source": "NewsNation",
+    "url": "https://www.yahoo.com/news/us/articles/data-shows-25-us-members-023852637.html"
+  },
+  {
+    "value": "13 ships",
+    "label": "attacked in one week",
+    "detail": "December 14 to 20, a record for the war.",
+    "source": "BBC Verify",
+    "url": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829"
+  },
+  {
+    "value": "323 ships",
+    "label": "turned back by the US blockade",
+    "detail": "Redirected in 2026 alongside 17 disabled, per CENTCOM year-end count released January 1.",
+    "source": "The Defense Post",
+    "url": "https://thedefensepost.com/2027/01/01/us-navy-redirected-323-commercial-ships-in-iran-blockade-last-year-centcom-says/"
+  },
+  {
+    "value": "$90.33",
+    "label": "a barrel of Brent crude",
+    "detail": "December 31, 2026 settlement, up 48.4 percent on the year.",
+    "source": "Clash Report",
+    "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
+  }
 ]

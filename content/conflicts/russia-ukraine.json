@@ -6,7 +6,7 @@
   "status": "active",
   "started": "2022-02-24",
   "ended": null,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "description": "Russia's full-scale war in Ukraine, long-range missile and drone exchanges, holiday ceasefires, prisoner swaps, and strikes on energy infrastructure.",
   "parties": [
     "Ukraine",
@@ -25,7 +25,7 @@
     "odesa",
     "bryansk"
   ],
-  "where_it_stands": "Heavy missile and drone barrages punctuated brief US-brokered 48-hour holiday pauses at Christmas and New Year's. Both sides traded accusations of frontline violations on January 1 while refraining from deep strikes during the New Year pause, [RFE/RL reported](https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html). Ukraine confirmed operational use of its domestic FP-7 ballistic missile and said 3,738 Ukrainians returned from captivity in 2026, [The Kyiv Independent reported](https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/), while Moscow set its 2027 conscription target at 286,000 men.",
+  "where_it_stands": "The second US-brokered 48-hour New Year truce expired at 23:01 Kyiv time on January 1, with Ukraine's General Staff reporting 9,775 Russian ceasefire violations (including 8,068 drone strikes, 1,615 shelling incidents, and 92 assaults) that killed 16 civilians and injured 44 while confirming no missile or aerial bomb strikes during the pause, [The Kyiv Independent](https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/) and [Euromaidan Press](https://euromaidanpress.com/2027/01/02/russia-resumes-missile-and-long-range-drone-strikes-hitting-a-sumy-apartment-block-within-an-hour-of-the-us-hailing-new-year-truces-lull-as-a-notable-milestone/) reported. Russia's Defense Ministry alleged 4,007 Ukrainian violations in an interim January 1 tally cited by [Anadolu Agency](https://www.aa.com.tr/en/eurasia/new-years-ceasefire-between-russia-ukraine-expires/4178354) and 6,770 in a post-truce count reported by [Euromaidan Press](https://euromaidanpress.com/2027/01/02/russia-resumes-missile-and-long-range-drone-strikes-hitting-a-sumy-apartment-block-within-an-hour-of-the-us-hailing-new-year-truces-lull-as-a-notable-milestone/), neither independently verified. Overnight into January 2, Russia resumed long-range strikes with Kh-59/69 missiles and 107 drones (46 jet-powered), hitting nine locations including a Sumy apartment block where 10 people were injured, [Euromaidan Press reported](https://euromaidanpress.com/2027/01/02/russia-resumes-missile-and-long-range-drone-strikes-hitting-a-sumy-apartment-block-within-an-hour-of-the-us-hailing-new-year-truces-lull-as-a-notable-milestone/).",
   "facts": [
     {
       "value": "286,000",
@@ -56,6 +56,13 @@
       "summary": "The United States and the United Arab Emirates mediated the late-December Russia-Ukraine prisoner swaps even as Gulf states confronted Iranian shipping strikes in Hormuz.",
       "source": "The Defense Post",
       "url": "https://thedefensepost.com/2026/12/31/ukraine-russia-each-free-350-more-prisoners-in-final-stage-of-holiday-swap/"
+    },
+    {
+      "target": "us-cuba",
+      "kind": "military",
+      "summary": "A declassified January 1 US intelligence letter to Congress explicitly linked Cuba's accelerating domestic drone program to global proliferation of battlefield drone lessons from the Russia-Ukraine war and noted possible Russian component reliance.",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2027/01/01/politics/us-intel-letter-cuba-drone-program-not-a-direct-threat"
     },
     {
       "target": "global-economy",

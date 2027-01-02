@@ -6,7 +6,7 @@
   "status": "active",
   "started": "2026-12-28",
   "ended": null,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "description": "US airstrikes on military warehouses at the Port of Havana shipyard over alleged drone production, followed by Cuba severing diplomatic ties.",
   "parties": [
     "United States",
@@ -18,7 +18,7 @@
     "diaz-canel",
     "cuban"
   ],
-  "where_it_stands": "At 2 a.m. Eastern on December 28, US forces operating outside Cuban airspace struck four warehouse units at a military facility and naval shipyard in the [Port of Havana](https://www.cbsnews.com/news/cuba-us-military-strikes/). President Donald Trump said the site was used to build and test attack drones threatening the United States, while Cuban President Miguel Diaz-Canel reported one injury and denied developing offensive weapons. Cuba [severed diplomatic relations with Washington](https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163) on December 29.",
+  "where_it_stands": "At 2 a.m. Eastern on December 28, US forces struck four warehouse units at a military shipyard in the [Port of Havana](https://www.cbsnews.com/news/cuba-us-military-strikes/), with President Donald Trump calling the site a direct threat to the US homeland and Cuba [severing diplomatic relations](https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163) on December 29. On January 1, a US intelligence community letter to Congress signed by CIA Director John Ratcliffe and Director of National Intelligence Jay Clayton, obtained by [CNN](https://www.cnn.com/2027/01/01/politics/us-intel-letter-cuba-drone-program-not-a-direct-threat), assessed that Cuba has accelerated its domestic drone program defensively since 2019 using Chinese and possibly Russian components, potentially in part after the early-2026 US capture of Venezuelan President Maduro, while stopping short of calling it capable of threatening the US mainland or showing intent to attack.",
   "facts": [
     {
       "value": "4 sites",
@@ -44,11 +44,18 @@
       "url": "https://www.i24news.tv/en/news/international/artc-us-destroys-iranian-sea-drone-suspected-of-trying-to-lay-mines-in-the-strait-of-hormuz-live-blog"
     },
     {
+      "target": "russia-ukraine",
+      "kind": "military",
+      "summary": "The January 1 US intelligence letter to Congress framed Cuba's growing drone proficiency within a global trend of smaller states adopting battlefield drone lessons from Ukraine, with heavy reliance on China and possibly Russia for specialized components.",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2027/01/01/politics/us-intel-letter-cuba-drone-program-not-a-direct-threat"
+    },
+    {
       "target": "global-politics",
       "kind": "diplomacy",
-      "summary": "Cuba's formal break in diplomatic relations with the United States on December 29 opened a new Western Hemisphere diplomatic crisis alongside ongoing US military commitments in the Middle East.",
-      "source": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+      "summary": "US intelligence assessed Cuba's urgent early-2026 foreign drone outreach followed in part from the US capture of Venezuelan President Maduro, as Havana's break in ties with Washington unfolded alongside renewed US strikes on Iran.",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2027/01/01/politics/us-intel-letter-cuba-drone-program-not-a-direct-threat"
     }
   ],
   "archive_note": null

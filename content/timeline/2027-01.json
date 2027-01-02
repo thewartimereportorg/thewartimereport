@@ -66,5 +66,142 @@
         "url": "https://english.wafa.ps/Pages/Details/178292"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "US intelligence letter stops short of calling Cuba drone program a mainland threat",
+    "summary": "A US intelligence community letter to Congress signed by CIA Director John Ratcliffe and Director of National Intelligence Jay Clayton assessed that Cuba has accelerated its domestic drone program defensively with Chinese and possibly Russian components, without describing capability or intent to strike the US mainland. The letter explicitly tied Havana's effort to battlefield drone lessons from the Russia-Ukraine war and early-2026 concerns after the US capture of Venezuelan President Maduro.",
+    "category": "politics",
+    "major": false,
+    "conflicts": [
+      "us-cuba",
+      "russia-ukraine"
+    ],
+    "sources": [
+      {
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/politics/us-intel-letter-cuba-drone-program-not-a-direct-threat"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Gaza New Year's Day death toll climbs to at least 20, highest under Eisenkot",
+    "summary": "Israeli military strikes across Gaza on January 1 killed at least 20 Palestinians, Palestinian officials reported, marking the deadliest single day since Prime Minister Gadi Eisenkot took office on December 10. Israel's military said it killed more than five Hamas and Islamic Jihad operatives on Friday as cumulative Gaza deaths surpassed 75,000.",
+    "category": "military",
+    "major": false,
+    "conflicts": [
+      "gaza-levant"
+    ],
+    "sources": [
+      {
+        "publisher": "Reuters via The Independent",
+        "url": "https://www.independent.co.uk/news/world/middle-east/israeli-strikes-gaza-ceasefire-eisenkot-b3111166.html"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "UN chief welcomes eastern DR Congo humanitarian pause amid Ebola outbreak",
+    "summary": "UN Caretaker Secretary-General Catherine Pollard welcomed the renewable one-month humanitarian pause between Kinshasa and the Front for the Refoundation of the Nation and urged faster operationalization of the Doha ceasefire verification mechanism. UN aid agency OCHA reported more than 600,000 displaced in South Kivu while Congolese health authorities logged more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces.",
+    "category": "humanitarian",
+    "major": false,
+    "conflicts": [
+      "eastern-drc"
+    ],
+    "sources": [
+      {
+        "publisher": "UN News",
+        "url": "https://news.un.org/en/story/2027/01/1169099"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "US and Israel resume full-scale strikes on Iran, targeting top leaders and Fordo",
+    "summary": "Ending a months-long lull in major bombing, US and Israeli forces launched sweeping air, missile, and drone strikes across at least 27 of Iran's 31 provinces, including more than 200 Israeli fighter jets, a US GBU-43 MOAB drop on a Hormuz island, and reported strikes on the Fordo nuclear site with no off-site radiation increase reported by the IAEA. Strikes targeted Supreme Leader Mojtaba Khamenei, whose fate remains unconfirmed, while Foreign Minister Abbas Araghchi and Iranian state media confirmed Saeed Jalili's death and Iranian state television reported the death of Ali Bagheri Kani.",
+    "category": "military",
+    "major": true,
+    "conflicts": [
+      "iran-war"
+    ],
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+        "publisher": "Reuters via Military Times",
+        "url": "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+      },
+      {
+        "publisher": "AFP via Al-Monitor",
+        "url": "https://www.al-monitor.com/originals/2027/01/middle-east-war-reignites-major-us-israeli-strikes-iran-retaliation"
+      },
+      {
+        "publisher": "NPR via GPB",
+        "url": "https://www.gpb.org/news/2027/01/01/the-us-and-israel-have-launched-new-strikes-against-iran"
+      },
+      {
+        "publisher": "The Hindu",
+        "url": "https://www.thehindu.com/news/international/us-israel-attack-iran-trump-khamenei-january-2-key-updates/article71882829.ece"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Iran retaliates across seven nations as Hormuz transit support and Qatari LNG ports halt",
+    "summary": "Iranian retaliatory barrages targeted at least seven Middle Eastern countries while drones hit the US Embassies in Riyadh and Baghdad and interception debris killed one Indian national in Dubai. As regional airspace closed, the US military suspended commercial Strait of Hormuz security support, the IRGC announced a Persian Gulf and Sea of Oman tanker berthing ban effective 5:00 p.m. Tehran time, and QatarEnergy suspended operations and ordered vessels out of Ras Laffan and Mesaieed ports.",
+    "category": "shipping",
+    "major": false,
+    "conflicts": [
+      "iran-war"
+    ],
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+        "publisher": "Middle East Monitor",
+        "url": "https://www.middleeastmonitor.com/20270102-iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/"
+      },
+      {
+        "publisher": "Clash Report",
+        "url": "https://clashreport.com/world/articles/qatarenergy-suspends-operations-at-ras-laffan-and-mesaieed-ports-939eo236kh"
+      },
+      {
+        "publisher": "BERNAMA / IRNA",
+        "url": "https://www.bernama.com/en/world/news.php?id=2654298"
+      },
+      {
+        "publisher": "L'Orient Today",
+        "url": "https://today.lorientlejour.com/article/1559357/us-israel-strike-iran-explosions-heard-in-tehran-isfahan-and-mashhad-live.html"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Russia resumes missile and drone strikes on Ukraine after New Year truce expires",
+    "summary": "Hours after the 48-hour US-brokered New Year ceasefire ended at 23:01 Kyiv time on January 1, Russia launched Kh-59/69 missiles and 107 drones overnight, hitting nine locations including a Sumy apartment block where 10 people were injured. Both sides traded unverified violation allegations covering the truce window, with Ukraine citing 9,775 Russian violations and Russia alleging 4,007 interim and 6,770 post-truce Ukrainian violations.",
+    "category": "military",
+    "major": false,
+    "conflicts": [
+      "russia-ukraine"
+    ],
+    "sources": [
+      {
+        "publisher": "The Kyiv Independent",
+        "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/"
+      },
+      {
+        "publisher": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2027/01/02/russia-resumes-missile-and-long-range-drone-strikes-hitting-a-sumy-apartment-block-within-an-hour-of-the-us-hailing-new-year-truces-lull-as-a-notable-milestone/"
+      },
+      {
+        "publisher": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/eurasia/new-years-ceasefire-between-russia-ukraine-expires/4178354"
+      }
+    ]
   }
 ]

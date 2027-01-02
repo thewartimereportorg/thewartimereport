@@ -6,7 +6,7 @@
   "status": "active",
   "started": "2022-03-28",
   "ended": null,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "description": "Fighting between Kinshasa and the Rwanda-backed Front for the Refoundation of the Nation in eastern Congo, now under a one-month humanitarian pause.",
   "parties": [
     "Democratic Republic of the Congo",
@@ -22,14 +22,28 @@
     "burundi",
     "rwanda"
   ],
-  "where_it_stands": "Kinshasa and the Rwanda-backed Front for the Refoundation of the Nation announced a [one-month humanitarian pause](https://www.ksat.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/) on December 31 after US- and Qatari-backed talks, entering its first full day on [January 1](https://www.thekampalareport.com/latest/africa/2027010174022/drc-frn-agree-to-one-month-humanitarian-pause-in-eastern-congo.html). Burundian President Evariste Ndayishimiye said on December 28 that Burundian forces remain deployed in eastern Congo without a withdrawal timetable.",
+  "where_it_stands": "Kinshasa and the Front for the Refoundation of the Nation (FRN, which succeeded AFC-M23 in October) entered a renewable [one-month humanitarian pause](https://www.ksat.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/) on December 31 at 10:00 p.m. local time after Qatari-, US-, and African Union-backed talks. On January 1, UN Caretaker Secretary-General Catherine Pollard welcomed the pause and urged faster operationalization of the Doha ceasefire verification mechanism with MONUSCO support, as UN aid agency OCHA reported more than 600,000 people displaced in South Kivu and Congolese health authorities recorded more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces, [UN News reported](https://news.un.org/en/story/2027/01/1169099).",
   "facts": [
     {
       "value": "30 days",
       "label": "Humanitarian pause",
-      "detail": "Took effect night of December 31 across active fronts to allow aid delivery.",
-      "source": "KSAT / AP",
-      "url": "https://www.ksat.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/"
+      "detail": "Renewable truce effective December 31 across active fronts to allow aid delivery.",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2027/01/1169099"
+    },
+    {
+      "value": "600,000+",
+      "label": "Displaced in South Kivu",
+      "detail": "People uprooted in South Kivu alone, per UN aid agency OCHA.",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2027/01/1169099"
+    },
+    {
+      "value": "7,184",
+      "label": "Confirmed Ebola deaths",
+      "detail": "Out of more than 14,000 confirmed cases across eight provinces, per Congolese health authorities.",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2027/01/1169099"
     }
   ],
   "connections": [
