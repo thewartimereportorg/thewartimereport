@@ -2,7 +2,7 @@
 title: Start here
 description: The 2026 Iran war in five minutes: what happened, who is involved and what is still undecided.
 ---
-The United States and Israel attacked Iran on February 28, 2026. Today, {{date}}, is Day {{day}}. The heavy bombing of the spring has stopped, but the war has not ended. It is now fought mostly at sea, over who may use the Strait of Hormuz.
+The United States and Israel attacked Iran on February 28, 2026. Today, {{date}}, is Day {{day}}. After months in which fighting centered on a US naval blockade and tanker attacks in the Strait of Hormuz, US and Israeli forces resumed full-scale air and missile strikes across Iran on January 2, 2027, triggering Iranian retaliation across the region and halting Gulf shipping.
 
 ## How it unfolded
 
@@ -12,14 +12,16 @@ The United States and Israel attacked Iran on February 28, 2026. Today, {{date}}
 
 **The June deal, June 17 to July 7.** Washington and Tehran signed a memorandum meant to end the war, and the blockade was lifted. The agreement lasted three weeks before ships were attacked and President Trump called it over. [Read why it collapsed](/analysis/how-the-june-deal-collapsed.html).
 
-**Blockade and sea war, July 8 to now.** The blockade has been enforced again since July 14. Iran has attacked tankers in and around the strait, with a wartime record in the week to December 20. [Read where things stand](/analysis/where-the-war-stands.html).
+**Blockade and sea war, July 8 to January 1.** The blockade was enforced again from July 14, with CENTCOM redirecting 323 commercial ships and disabling 17 across 2026 while Iran escalated tanker attacks in and around the strait.
+
+**Renewed air war, January 2 onward.** US and Israeli forces launched sweeping strikes across at least 27 Iranian provinces, killing senior officials as Iran retaliated across seven countries and Qatari LNG ports and US Hormuz transit support halted. [Read where things stand](/analysis/where-the-war-stands.html).
 
 ## Who is who
 
 | Name | Role |
 | --- | --- |
 | Donald Trump | US president |
-| Mojtaba Khamenei | Iran's supreme leader since March, son of Ali Khamenei |
+| Mojtaba Khamenei | Iran's supreme leader since March, son of Ali Khamenei; targeted in January 2 strikes with his fate unconfirmed |
 | Masoud Pezeshkian | Iran's president |
 | Abbas Araghchi | Iran's foreign minister and main negotiator |
 | Gadi Eisenkot | Israel's prime minister since December 10, succeeding Benjamin Netanyahu |

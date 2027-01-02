@@ -1,7 +1,8 @@
 ---
 title: How the US came to blockade Iran during a ceasefire
-description: What the US naval blockade of Iran covers, how it is enforced, how Iran has answered it, and where it stands in late December 2026.
+description: What the US naval blockade of Iran covers, how it is enforced, how Iran has answered it, and where it stands as strikes resume in January 2027.
 date: 2026-12-21
+updated: 2027-01-02
 kind: explainer
 ---
 
@@ -54,8 +55,8 @@ In November the US added a task force to disrupt [Iran's land and Caspian Sea ro
 
 ## Where it stands now
 
-As of December 20, Central Command said it had [redirected 174 commercial ships, disabled seven and let 122 through](https://www.israelnationalnews.com/news/439149) for humanitarian reasons. These are the military's own figures.
+In a year-end count released on January 1, 2027, Central Command said US forces [redirected 323 commercial ships and disabled 17](https://thedefensepost.com/2027/01/01/us-navy-redirected-323-commercial-ships-in-iran-blockade-last-year-centcom-says/) under the blockade in 2026, after reporting 122 humanitarian passages through December 20. These are the military's own figures.
 
-The economic effect is severe. The International Monetary Fund said on December 10 that Iran's seaborne oil exports were [effectively at zero](https://www.iranintl.com/en/202612105705), down from about 1.8 million barrels a day before the war. Iran's acting oil minister had disputed US claims that exports had stopped.
+The economic effect is severe. The International Monetary Fund said on December 10 that Iran's seaborne oil exports were [effectively at zero](https://www.iranintl.com/en/202612105705), down from about 1.8 million barrels a day before the war, and analysts at Kpler estimated on January 1 that roughly 43 million barrels of Iranian crude remained [stranded inside the Gulf](https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/).
 
-Pressure has not produced a settlement. On December 1, Trump said he was [no longer seeking an agreement](https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal), and Iran threatened to block Gulf states' oil exports if the blockade continued. On December 14, Iran's top security official, Mohsen Rezaei, said its forces had [orders to strike US ships](https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says) that came within a certain distance of Iranian vessels. He did not say what that distance was.
+Pressure did not produce a settlement. After months of tanker attacks, the US and Israel [resumed full-scale strikes on Iran](https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/) overnight on January 1 to 2. As Iran retaliated across the Gulf, the US military suspended commercial Strait of Hormuz security support, QatarEnergy [halted Ras Laffan and Mesaieed ports](https://clashreport.com/world/articles/qatarenergy-suspends-operations-at-ras-laffan-and-mesaieed-ports-939eo236kh), and the IRGC [banned oil tankers from berthing](https://www.bernama.com/en/world/news.php?id=2654298) at Persian Gulf and Sea of Oman terminals.
